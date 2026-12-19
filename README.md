@@ -1,6 +1,6 @@
 # Shaik Ahad · Software Engineer
 
-I build learning tools and machine learning systems. My projects explore how to schedule the next kanji review, reproduce a model training run and guide visitors through a virtual museum.
+B.Tech CSE graduate (SRM University AP, 2026). I build full-stack and applied-AI software: web apps, RAG systems and VR.
 
 [Portfolio](https://v0-profileshaikahad.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shaik-ahad-860a40258/) · [Email](mailto:shaikahadahamad@gmail.com)
 
